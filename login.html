@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ABM Admin Login | eBiz Connect</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+
+background:linear-gradient(135deg,#FFD54F,#FFF8DC);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.login-box{
+
+background:white;
+width:420px;
+padding:40px;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+text-align:center;
+
+}
+
+.logo{
+
+font-size:55px;
+margin-bottom:10px;
+
+}
+
+.login-box h1{
+
+color:#F9A825;
+margin-bottom:10px;
+
+}
+
+.login-box p{
+
+margin-bottom:30px;
+color:#666;
+
+}
+
+.input-group{
+
+text-align:left;
+margin-bottom:20px;
+
+}
+
+.input-group label{
+
+display:block;
+margin-bottom:8px;
+font-weight:600;
+
+}
+
+.input-group input{
+
+width:100%;
+padding:15px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:15px;
+
+}
+
+.login-btn{
+
+width:100%;
+padding:15px;
+background:#FFD54F;
+border:none;
+border-radius:35px;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.login-btn:hover{
+
+background:#FBC02D;
+
+}
+
+.note{
+
+margin-top:25px;
+font-size:14px;
+color:#777;
+
+}
+
+.back{
+
+margin-top:25px;
+display:inline-block;
+text-decoration:none;
+color:#F9A825;
+font-weight:bold;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<div class="logo">
+🛍
+</div>
+
+<h1>ABM Admin Portal</h1>
+
+<p>
+Only authorized ABM administrators may access the dashboard.
+</p>
+
+<form action="dashboard.html">
+
+<div class="input-group">
+
+<label>Username</label>
+
+<input
+type="text"
+placeholder="Enter username"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>Password</label>
+
+<input
+type="password"
+placeholder="Enter password"
+required>
+
+</div>
+
+<button class="login-btn">
+
+Login
+
+</button>
+
+</form>
+
+<p class="note">
+
+Demo Login
+
+<br><br>
+
+Username:
+<strong>admin</strong>
+
+<br>
+
+Password:
+<strong>123456</strong>
+
+</p>
+
+<a href="index.html" class="back">
+
+← Back to Home
+
+</a>
+
+</div>
+
+</body>
+</html>

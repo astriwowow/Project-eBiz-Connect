@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ABM Dashboard | eBiz Connect</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+background:#FFFDF5;
+font-family:'Poppins',sans-serif;
+}
+
+.header{
+background:#FFD54F;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.header h2{
+color:#6D4C41;
+}
+
+.logout{
+text-decoration:none;
+background:white;
+padding:10px 22px;
+border-radius:30px;
+font-weight:bold;
+color:#444;
+}
+
+.container{
+padding:40px 8%;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-bottom:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:18px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+text-align:center;
+}
+
+.card h1{
+color:#F9A825;
+font-size:45px;
+margin-bottom:10px;
+}
+
+.card p{
+font-weight:600;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+border-radius:15px;
+overflow:hidden;
+margin-top:20px;
+}
+
+th{
+background:#FFD54F;
+padding:15px;
+text-align:left;
+}
+
+td{
+padding:15px;
+border-bottom:1px solid #eee;
+}
+
+.status{
+padding:6px 12px;
+border-radius:20px;
+font-size:13px;
+font-weight:bold;
+}
+
+.pending{
+background:#FFF3CD;
+color:#856404;
+}
+
+.approved{
+background:#D4EDDA;
+color:#155724;
+}
+
+.rejected{
+background:#F8D7DA;
+color:#721C24;
+}
+
+.btn{
+padding:8px 15px;
+border-radius:20px;
+text-decoration:none;
+font-size:14px;
+margin-right:5px;
+display:inline-block;
+}
+
+.approve{
+background:#4CAF50;
+color:white;
+}
+
+.reject{
+background:#E53935;
+color:white;
+}
+
+.view{
+background:#FFD54F;
+color:#333;
+}
+
+.section-title{
+margin-top:50px;
+margin-bottom:15px;
+color:#F9A825;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+margin-top:25px;
+}
+
+.stat-box{
+background:white;
+padding:25px;
+border-radius:18px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.progress{
+background:#eee;
+height:12px;
+border-radius:20px;
+margin-top:12px;
+overflow:hidden;
+}
+
+.progress span{
+display:block;
+height:100%;
+background:#FFD54F;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<h2>🛍 eBiz Connect Admin Dashboard</h2>
+
+<a href="login.html" class="logout">
+Logout
+</a>
+
+</div>
+
+<div class="container">
+
+<div class="cards">
+
+<div class="card">
+<h1>53</h1>
+<p>Total Businesses</p>
+</div>
+
+<div class="card">
+<h1>12</h1>
+<p>Pending Applications</p>
+</div>
+
+<div class="card">
+<h1>39</h1>
+<p>Approved Businesses</p>
+</div>
+
+<div class="card">
+<h1>2</h1>
+<p>Rejected</p>
+</div>
+
+<div class="card">
+<h1>61</h1>
+<p>Student Entrepreneurs</p>
+</div>
+
+</div>
+
+<h2 class="section-title">
+Pending Business Applications
+</h2>
+
+<table>
+
+<tr>
+
+<th>Business</th>
+<th>Owner</th>
+<th>Category</th>
+<th>Status</th>
+<th>Actions</th>
+
+</tr>
+
+<tr>
+
+<td>Julia's Snack Corner</td>
+
+<td>Julia Nicole Españo</td>
+
+<td>Food</td>
+
+<td>
+
+<span class="status pending">
+Pending
+</span>
+
+</td>
+
+<td>
+
+<a href="#" class="btn approve">
+Approve
+</a>
+
+<a href="#" class="btn reject">
+Reject
+</a>
+
+<a href="business.html" class="btn view">
+View
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Craft Studio</td>
+
+<td>Maria Santos</td>
+
+<td>Arts & Crafts</td>
+
+<td>
+
+<span class="status approved">
+Approved
+</span>
+
+</td>
+
+<td>
+
+<a href="business.html" class="btn view">
+View
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>Print & Go</td>
+
+<td>John Cruz</td>
+
+<td>Services</td>
+
+<td>
+
+<span class="status pending">
+Pending
+</span>
+
+</td>
+
+<td>
+
+<a href="#" class="btn approve">
+Approve
+</a>
+
+<a href="#" class="btn reject">
+Reject
+</a>
+
+<a href="business.html" class="btn view">
+View
+</a>
+
+</td>
+
+</tr>
+
+</table>
+
+<h2 class="section-title">
+Marketplace Statistics
+</h2>
+
+<div class="stats">
+
+<div class="stat-box">
+
+<h3>Food Businesses</h3>
+
+<p>18 Businesses</p>
+
+<div class="progress">
+
+<span style="width:80%;"></span>
+
+</div>
+
+</div>
+
+<div class="stat-box">
+
+<h3>Services</h3>
+
+<p>11 Businesses</p>
+
+<div class="progress">
+
+<span style="width:60%;"></span>
+
+</div>
+
+</div>
+
+<div class="stat-box">
+
+<h3>School Supplies</h3>
+
+<p>9 Businesses</p>
+
+<div class="progress">
+
+<span style="width:45%;"></span>
+
+</div>
+
+</div>
+
+<div class="stat-box">
+
+<h3>New Businesses This Month</h3>
+
+<p>12 New Listings</p>
+
+<div class="progress">
+
+<span style="width:70%;"></span>
+
+</div>
+
+</div>
+
+</div>
+
+<h2 class="section-title">
+Administrator Information
+</h2>
+
+<div class="stat-box">
+
+<p><strong>Logged in as:</strong> ABM Administrator</p>
+
+<p><strong>Department:</strong> ABM Strand</p>
+
+<p><strong>Role:</strong> Marketplace Administrator</p>
+
+<p><strong>Responsibilities:</strong></p>
+
+<ul style="margin-left:20px; margin-top:10px; line-height:2;">
+
+<li>Review new business submissions</li>
+
+<li>Approve or reject applications</li>
+
+<li>Update marketplace listings</li>
+
+<li>Monitor website activity</li>
+
+<li>Ensure compliance with school policies</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</body>
+</html>

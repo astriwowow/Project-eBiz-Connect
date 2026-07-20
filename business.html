@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Business Profile | eBiz Connect</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+.banner{
+height:320px;
+background:linear-gradient(135deg,#FFD54F,#FFE082);
+display:flex;
+align-items:center;
+justify-content:center;
+color:#6D4C41;
+text-align:center;
+}
+
+.banner h1{
+font-size:50px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:50px 8%;
+}
+
+.profile{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:40px;
+margin-bottom:50px;
+}
+
+.gallery img{
+width:100%;
+height:420px;
+object-fit:cover;
+border-radius:20px;
+margin-bottom:20px;
+}
+
+.thumbnail{
+display:flex;
+gap:15px;
+}
+
+.thumbnail img{
+width:110px;
+height:110px;
+object-fit:cover;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+}
+
+.thumbnail img:hover{
+transform:scale(1.05);
+}
+
+.info{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.info h2{
+margin-bottom:10px;
+color:#F9A825;
+}
+
+.price{
+font-size:28px;
+font-weight:bold;
+color:#2E7D32;
+margin:15px 0;
+}
+
+.rating{
+font-size:20px;
+color:#FF9800;
+margin-bottom:20px;
+}
+
+.details{
+line-height:2;
+}
+
+.contact-buttons{
+display:grid;
+gap:15px;
+margin-top:25px;
+}
+
+.contact-buttons a{
+text-align:center;
+padding:14px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+background:#FFD54F;
+color:#333;
+transition:.3s;
+}
+
+.contact-buttons a:hover{
+background:#FBC02D;
+}
+
+.section{
+margin-top:60px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.product-card{
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.product-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.product-card div{
+padding:20px;
+}
+
+.review{
+background:#FFF8DC;
+padding:20px;
+border-radius:15px;
+margin-bottom:20px;
+}
+
+@media(max-width:900px){
+
+.profile{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h2>🛍 eBiz Connect</h2>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="marketplace.html">Marketplace</a>
+<a href="submit.html">Submit Business</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="banner">
+
+<div>
+
+<h1>Julia's Snack Corner</h1>
+
+<p>Affordable snacks and drinks for everyone.</p>
+
+</div>
+
+</section>
+
+<div class="container">
+
+<div class="profile">
+
+<div class="gallery">
+
+<img src="images/sample1.jpg" alt="Business">
+
+<div class="thumbnail">
+
+<img src="images/sample1.jpg">
+
+<img src="images/sample2.jpg">
+
+<img src="images/sample3.jpg">
+
+<img src="images/sample4.jpg">
+
+</div>
+
+</div>
+
+<div class="info">
+
+<h2>Business Information</h2>
+
+<div class="rating">
+⭐⭐⭐⭐⭐ (4.9/5)
+</div>
+
+<div class="price">
+Starts at ₱20
+</div>
+
+<div class="details">
+
+<strong>Owner:</strong> Julia Nicole Españo
+
+<br>
+
+<strong>Category:</strong> Food & Drinks
+
+<br>
+
+<strong>Location:</strong> Allen National High School
+
+<br>
+
+<strong>Business Hours:</strong>
+
+Monday - Friday
+
+8:00 AM - 5:00 PM
+
+<br>
+
+<strong>Payment:</strong>
+
+Cash / GCash
+
+</div>
+
+<div class="contact-buttons">
+
+<a href="#">💬 Message Seller</a>
+
+<a href="#">📱 Call Seller</a>
+
+<a href="#">🌐 Facebook Page</a>
+
+</div>
+
+</div>
+
+</div>
+
+<section class="section">
+
+<h2>About the Business</h2>
+
+<p>
+
+Julia's Snack Corner offers affordable snacks, refreshments, and homemade treats perfect for students and teachers. Our goal is to provide delicious food at student-friendly prices while promoting student entrepreneurship.
+
+</p>
+
+</section>
+
+<section class="section">
+
+<h2>Available Products</h2>
+
+<div class="products">
+
+<div class="product-card">
+
+<img src="images/sample1.jpg">
+
+<div>
+
+<h3>Chocolate Brownies</h3>
+
+<p>Rich and chewy brownies.</p>
+
+<strong>₱35</strong>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/sample2.jpg">
+
+<div>
+
+<h3>Milk Tea</h3>
+
+<p>Refreshing flavored milk tea.</p>
+
+<strong>₱60</strong>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/sample3.jpg">
+
+<div>
+
+<h3>Cookies</h3>
+
+<p>Freshly baked cookies.</p>
+
+<strong>₱25</strong>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Customer Reviews</h2>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<h4>Maria Santos</h4>
+
+<p>
+
+"The brownies are delicious and affordable! Highly recommended."
+
+</p>
+
+</div>
+
+<div class="review">
+
+⭐⭐⭐⭐⭐
+
+<h4>John Cruz</h4>
+
+<p>
+
+"Fast service and very friendly seller."
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Related Businesses</h2>
+
+<div class="products">
+
+<div class="product-card">
+
+<img src="images/sample5.jpg">
+
+<div>
+
+<h3>Sweet Treats</h3>
+
+<p>Homemade desserts.</p>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/sample6.jpg">
+
+<div>
+
+<h3>Snack Hub</h3>
+
+<p>Affordable school snacks.</p>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/sample4.jpg">
+
+<div>
+
+<h3>Craft Studio</h3>
+
+<p>Customized gifts.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+<div>
+
+<h3>eBiz Connect</h3>
+
+<p>
+Empowering Student Entrepreneurs Through Digital Innovation
+</p>
+
+</div>
+
+<div>
+
+<h4>Quick Links</h4>
+
+<a href="index.html">Home</a><br>
+<a href="marketplace.html">Marketplace</a><br>
+<a href="submit.html">Submit Business</a><br>
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div>
+
+<h4>Managed By</h4>
+
+<p>ABM Strand</p>
+
+<p>Allen National High School</p>
+
+</div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marketplace | eBiz Connect</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+.market-banner{
+background:linear-gradient(135deg,#FFD54F,#FFF8DC);
+padding:70px 10%;
+text-align:center;
+}
+
+.market-banner h1{
+font-size:50px;
+color:#7A5500;
+margin-bottom:15px;
+}
+
+.market-banner p{
+max-width:700px;
+margin:auto;
+font-size:18px;
+}
+
+.search-area{
+padding:40px 10%;
+background:white;
+}
+
+.search-box{
+display:flex;
+max-width:700px;
+margin:auto;
+}
+
+.search-box input{
+flex:1;
+padding:16px;
+border:2px solid #FFD54F;
+border-radius:40px 0 0 40px;
+outline:none;
+font-size:16px;
+}
+
+.search-box button{
+background:#FFD54F;
+border:none;
+padding:16px 30px;
+border-radius:0 40px 40px 0;
+cursor:pointer;
+font-weight:bold;
+}
+
+.filters{
+margin-top:30px;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.filter-btn{
+padding:10px 22px;
+background:#FFF8DC;
+border:2px solid #FFD54F;
+border-radius:30px;
+cursor:pointer;
+font-weight:600;
+transition:.3s;
+}
+
+.filter-btn:hover{
+background:#FFD54F;
+}
+
+.market-grid{
+padding:60px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.market-card{
+
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+
+}
+
+.market-card:hover{
+transform:translateY(-8px);
+}
+
+.market-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.market-content{
+padding:20px;
+}
+
+.market-content h3{
+margin-bottom:10px;
+}
+
+.market-content p{
+font-size:15px;
+margin-bottom:10px;
+}
+
+.price{
+font-size:22px;
+font-weight:bold;
+color:#2E7D32;
+margin:10px 0;
+}
+
+.rating{
+color:#FF9800;
+margin-bottom:15px;
+}
+
+.tags{
+
+display:flex;
+gap:10px;
+margin-bottom:15px;
+flex-wrap:wrap;
+
+}
+
+.tag{
+
+background:#FFF3C4;
+padding:5px 12px;
+border-radius:20px;
+font-size:13px;
+
+}
+
+.buttons{
+display:flex;
+gap:10px;
+}
+
+.buttons a{
+
+flex:1;
+text-align:center;
+padding:10px;
+background:#FFD54F;
+text-decoration:none;
+color:#333;
+border-radius:30px;
+font-weight:bold;
+
+}
+
+.buttons a:hover{
+
+background:#FBC02D;
+
+}
+
+.load{
+
+text-align:center;
+padding-bottom:70px;
+
+}
+
+.load button{
+
+padding:15px 35px;
+background:#FFD54F;
+border:none;
+border-radius:40px;
+font-size:16px;
+cursor:pointer;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h2>🛍 eBiz Connect</h2>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="marketplace.html">Marketplace</a>
+<a href="submit.html">Submit Business</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="market-banner">
+
+<h1>Marketplace</h1>
+
+<p>
+
+Browse businesses owned by students from our school community.
+
+</p>
+
+</section>
+
+<section class="search-area">
+
+<div class="search-box">
+
+<input type="text" placeholder="Search businesses...">
+
+<button>Search</button>
+
+</div>
+
+<div class="filters">
+
+<button class="filter-btn">All</button>
+
+<button class="filter-btn">Food</button>
+
+<button class="filter-btn">Clothing</button>
+
+<button class="filter-btn">Accessories</button>
+
+<button class="filter-btn">School Supplies</button>
+
+<button class="filter-btn">Services</button>
+
+<button class="filter-btn">Arts & Crafts</button>
+
+</div>
+
+</section>
+
+<section class="market-grid">
+
+<div class="market-card">
+
+<img src="images/sample1.jpg">
+
+<div class="market-content">
+
+<h3>Julia's Snack Corner</h3>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p>Affordable snacks and refreshments perfect for recess and lunch.</p>
+
+<div class="tags">
+
+<span class="tag">Food</span>
+
+<span class="tag">Best Seller</span>
+
+</div>
+
+<div class="price">Starts at ₱20</div>
+
+<div class="buttons">
+
+<a href="business.html">View</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="market-card">
+
+<img src="images/sample2.jpg">
+
+<div class="market-content">
+
+<h3>Print & Go</h3>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p>Printing, photocopying, typing and document services.</p>
+
+<div class="tags">
+
+<span class="tag">Services</span>
+
+<span class="tag">Printing</span>
+
+</div>
+
+<div class="price">Starts at ₱5</div>
+
+<div class="buttons">
+
+<a href="business.html">View</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="market-card">
+
+<img src="images/sample3.jpg">
+
+<div class="market-content">
+
+<h3>Craft Studio</h3>
+
+<div class="rating">⭐⭐⭐⭐☆</div>
+
+<p>Customized gifts, keychains, stickers and souvenirs.</p>
+
+<div class="tags">
+
+<span class="tag">Crafts</span>
+
+<span class="tag">Custom</span>
+
+</div>
+
+<div class="price">Starts at ₱60</div>
+
+<div class="buttons">
+
+<a href="business.html">View</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="market-card">
+
+<img src="images/sample4.jpg">
+
+<div class="market-content">
+
+<h3>Style Closet</h3>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p>Affordable pre-loved clothes and fashion accessories.</p>
+
+<div class="tags">
+
+<span class="tag">Clothing</span>
+
+</div>
+
+<div class="price">Starts at ₱100</div>
+
+<div class="buttons">
+
+<a href="business.html">View</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="market-card">
+
+<img src="images/sample5.jpg">
+
+<div class="market-content">
+
+<h3>Study Hub</h3>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p>Notebooks, pens, reviewers and school essentials.</p>
+
+<div class="tags">
+
+<span class="tag">School Supplies</span>
+
+</div>
+
+<div class="price">Starts at ₱15</div>
+
+<div class="buttons">
+
+<a href="business.html">View</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="market-card">
+
+<img src="images/sample6.jpg">
+
+<div class="market-content">
+
+<h3>Sweet Treats</h3>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p>Cookies, brownies, cupcakes and homemade desserts.</p>
+
+<div class="tags">
+
+<span class="tag">Food</span>
+
+</div>
+
+<div class="price">Starts at ₱35</div>
+
+<div class="buttons">
+
+<a href="business.html">View</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="load">
+
+<button>Load More Businesses</button>
+
+</div>
+
+<footer>
+
+<div>
+
+<h3>eBiz Connect</h3>
+
+<p>
+Empowering Student Entrepreneurs Through Digital Innovation
+</p>
+
+</div>
+
+<div>
+
+<h4>Quick Links</h4>
+
+<a href="index.html">Home</a><br>
+<a href="about.html">About</a><br>
+<a href="submit.html">Submit Business</a><br>
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div>
+
+<h4>Managed By</h4>
+
+<p>ABM Strand</p>
+
+<p>Allen National High School</p>
+
+</div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Submit Your Business | eBiz Connect</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+.banner{
+background:linear-gradient(135deg,#FFD54F,#FFF8DC);
+padding:70px 10%;
+text-align:center;
+}
+
+.banner h1{
+font-size:50px;
+color:#7A5500;
+margin-bottom:15px;
+}
+
+.banner p{
+max-width:700px;
+margin:auto;
+}
+
+.form-container{
+max-width:900px;
+margin:50px auto;
+padding:40px;
+background:white;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.form-section{
+margin-bottom:40px;
+}
+
+.form-section h2{
+color:#F9A825;
+margin-bottom:20px;
+border-left:6px solid #FFD54F;
+padding-left:12px;
+}
+
+.row{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+label{
+display:block;
+margin-bottom:8px;
+font-weight:600;
+}
+
+input,
+select,
+textarea{
+width:100%;
+padding:14px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:15px;
+margin-bottom:18px;
+}
+
+textarea{
+height:130px;
+resize:vertical;
+}
+
+.upload{
+border:2px dashed #FFD54F;
+padding:30px;
+text-align:center;
+border-radius:15px;
+background:#FFFDF4;
+}
+
+.checkbox{
+display:flex;
+align-items:flex-start;
+gap:10px;
+margin:25px 0;
+}
+
+.checkbox input{
+width:auto;
+margin-top:5px;
+}
+
+.submit-btn{
+background:#FFD54F;
+border:none;
+padding:15px 35px;
+border-radius:35px;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+.submit-btn:hover{
+background:#FBC02D;
+}
+
+.note{
+background:#FFF8DC;
+padding:20px;
+border-radius:15px;
+margin-bottom:30px;
+}
+
+@media(max-width:800px){
+
+.row{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h2>🛍 eBiz Connect</h2>
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="marketplace.html">Marketplace</a>
+<a href="submit.html">Submit Business</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="banner">
+
+<h1>Submit Your Business</h1>
+
+<p>
+Fill out the form below to showcase your business on the eBiz Connect marketplace.
+All submissions will be reviewed by the ABM Strand before publication.
+</p>
+
+</section>
+
+<div class="form-container">
+
+<div class="note">
+
+<strong>Before submitting:</strong>
+
+<ul style="margin-top:10px; margin-left:20px;">
+<li>Provide accurate business information.</li>
+<li>Upload clear product photos.</li>
+<li>Only student-owned businesses are accepted.</li>
+<li>Your submission will be reviewed before being published.</li>
+</ul>
+
+</div>
+
+<form action="success.html">
+
+<div class="form-section">
+
+<h2>Owner Information</h2>
+
+<div class="row">
+
+<div>
+
+<label>Full Name</label>
+<input type="text" required>
+
+</div>
+
+<div>
+
+<label>Grade & Section</label>
+<input type="text" placeholder="Example: Grade 12 - Australia" required>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div>
+
+<label>Contact Number</label>
+<input type="tel" required>
+
+</div>
+
+<div>
+
+<label>Email Address</label>
+<input type="email">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="form-section">
+
+<h2>Business Information</h2>
+
+<label>Business Name</label>
+<input type="text" required>
+
+<label>Business Category</label>
+
+<select required>
+
+<option>Choose Category</option>
+
+<option>Food</option>
+
+<option>Clothing</option>
+
+<option>School Supplies</option>
+
+<option>Accessories</option>
+
+<option>Arts & Crafts</option>
+
+<option>Services</option>
+
+<option>Others</option>
+
+</select>
+
+<label>Business Description</label>
+
+<textarea placeholder="Tell us about your business..." required></textarea>
+
+<div class="row">
+
+<div>
+
+<label>Price Range</label>
+
+<input type="text" placeholder="Example: ₱20 - ₱150">
+
+</div>
+
+<div>
+
+<label>Pickup / Meet-up Location</label>
+
+<input type="text">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="form-section">
+
+<h2>Business Photos</h2>
+
+<div class="upload">
+
+📷
+
+<h3>Upload Product Images</h3>
+
+<p>You may upload up to 5 photos.</p>
+
+<br>
+
+<input type="file" multiple>
+
+</div>
+
+</div>
+
+<div class="form-section">
+
+<h2>Social Media</h2>
+
+<div class="row">
+
+<div>
+
+<label>Facebook Page/Profile</label>
+
+<input type="url">
+
+</div>
+
+<div>
+
+<label>Instagram / TikTok</label>
+
+<input type="url">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="checkbox">
+
+<input type="checkbox" required>
+
+<p>
+
+I confirm that the information provided is true and that my business follows the school rules and regulations. I understand that eBiz Connect may reject or remove submissions that violate school policies.
+
+</p>
+
+</div>
+
+<center>
+
+<button class="submit-btn">
+
+Submit Business
+
+</button>
+
+</center>
+
+</form>
+
+</div>
+
+<footer>
+
+<div>
+
+<h3>eBiz Connect</h3>
+
+<p>Empowering Student Entrepreneurs Through Digital Innovation</p>
+
+</div>
+
+<div>
+
+<h4>Quick Links</h4>
+
+<a href="index.html">Home</a><br>
+<a href="about.html">About</a><br>
+<a href="marketplace.html">Marketplace</a><br>
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div>
+
+<h4>Managed By</h4>
+
+<p>ABM Strand</p>
+
+<p>Allen National High School</p>
+
+</div>
+
+</footer>
+
+</body>
+</html>
